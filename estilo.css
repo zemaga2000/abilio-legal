@@ -41,3 +41,7 @@ a { color: var(--text); }
 .nav { font-size: 14px; color: var(--text-secondary); }
 .nav a { color: var(--text-secondary); }
 .meta { color: var(--text-secondary); font-size: 14px; margin: 0; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.45; margin: 8px 0 16px; }
+th, td { text-align: left; vertical-align: top; padding: 8px 6px; border-bottom: 1px solid var(--divider); }
+th { color: var(--text-secondary); font-weight: 600; }
+@media (max-width: 520px) { table, tbody, tr, th, td { display: block; } tr:first-child { display: none; } tr { padding: 8px 0; border-bottom: 1px solid var(--divider); } td { border: 0; padding: 2px 0; } td:first-child { font-weight: 600; } }

@@ -8,49 +8,163 @@
 </head>
 <body>
 <main>
-<p class="nav"><a href="./">Abílio</a> · <a href="termos.html">Termos</a></p>
+<p class="nav"><a href="./">Abílio</a> · <a href="termos.html">Termos</a> · <a href="#en">English</a></p>
 
 <h1>Política de Privacidade</h1>
-<p class="meta">Versão provisória · 20 de outubro de 2026</p>
+<p class="meta">Versão provisória para a beta fechada · em vigor desde 20 de novembro de 2026</p>
 
 <section lang="pt-PT">
 <h2>Português</h2>
-<p>O Abílio é uma app de iPhone de finanças pessoais <strong>em desenvolvimento</strong>. Nesta fase é usada <strong>apenas pelo seu criador</strong>, com as suas próprias contas, para uso pessoal e não comercial. Não está disponível ao público.</p>
 
-<h3>O essencial</h3>
+<h3>1. Quem somos</h3>
+<p>O Abílio é uma app de iPhone de finanças pessoais <strong>em desenvolvimento</strong>, numa <strong>beta fechada</strong> distribuída pelo TestFlight a um pequeno grupo de pessoas convidadas, para uso pessoal e não comercial. Não está disponível ao público.</p>
+<p><strong>Responsável pelo tratamento:</strong> José Maria Lindo dos Santos Filipe de Magalhães, pessoa singular, Portugal. <strong>Contacto:</strong> <a href="mailto:abilio.tracker@outlook.com">abilio.tracker@outlook.com</a>. Não existe encarregado de proteção de dados (não é obrigatório nesta dimensão); usa o mesmo contacto para qualquer assunto de privacidade.</p>
+
+<h3>2. O princípio</h3>
 <ul>
-<li><strong>Só lemos dados.</strong> O Abílio não faz pagamentos nem transferências e nunca move dinheiro.</li>
-<li><strong>Não pedimos as credenciais do banco.</strong> A autorização é dada diretamente no banco, através da Enable Banking (prestador autorizado ao abrigo da PSD2).</li>
-<li><strong>Os dados ficam no iPhone.</strong> Saldos e movimentos são guardados no próprio telemóvel. O servidor (Supabase, na União Europeia) só guarda o identificador da autorização bancária, encriptado, e os movimentos apenas passam por ele durante a sincronização.</li>
-<li><strong>Não partilhamos nem vendemos dados</strong>, não fazemos publicidade nem rastreio.</li>
+<li><strong>Os teus dados financeiros ficam no teu iPhone.</strong> Saldos, movimentos, categorias, orçamento, metas, carteiras e investimentos são guardados numa base de dados no próprio telemóvel. As chaves e tokens que introduzes (por exemplo da Binance ou da Interactive Brokers) ficam no Porta-chaves (Keychain) do iPhone.</li>
+<li><strong>Só lemos dados.</strong> O Abílio não faz pagamentos, transferências nem negociações e nunca move dinheiro.</li>
+<li><strong>Nunca pedimos as credenciais do banco.</strong> A autorização é dada no próprio banco.</li>
+<li><strong>Não vendemos dados</strong>, não fazemos publicidade, não usamos ferramentas de análise de utilização nem rastreamos entre apps ou sites.</li>
 </ul>
 
-<h3>Os teus direitos</h3>
-<p>Podes pedir acesso, correção ou eliminação dos teus dados, e revogar a autorização bancária a qualquer momento no teu banco ou escrevendo para o contacto abaixo. Podes também apresentar queixa à Comissão Nacional de Proteção de Dados (<a href="https://www.cnpd.pt">www.cnpd.pt</a>).</p>
+<h3>3. Que dados tratamos, para quê e com que fundamento</h3>
+<table>
+<tr><th>Dados</th><th>Finalidade</th><th>Fundamento (RGPD, art. 6.º)</th></tr>
+<tr><td>Email e identificador da conta (da entrada com a Apple ou a Google)</td><td>Criar a conta e entrar</td><td>Execução do contrato (b)</td></tr>
+<tr><td>Banco escolhido, estado e validade da ligação, identificador da autorização bancária (encriptado)</td><td>Ligar e sincronizar as tuas contas bancárias</td><td>Execução do contrato (b); a autorização do acesso à conta é dada por ti no banco, ao abrigo da PSD2</td></tr>
+<tr><td>Saldos e movimentos bancários</td><td>Mostrar-tos na app. Passam pelo servidor apenas durante a sincronização e não ficam lá guardados</td><td>Execução do contrato (b)</td></tr>
+<tr><td>Nome da loja de um movimento (sem nomes de pessoas)</td><td>Procurar a categoria numa base partilhada de lojas. Quando nenhuma conhece a loja, o nome é contado de forma anónima para ser categorizado à mão e servir a todos</td><td>Interesse legítimo (f) em categorizar automaticamente; podes opor-te desligando «Categorizar com IA»</td></tr>
+<tr><td>Descrição e valor de movimentos de lojas desconhecidas</td><td>Sugerir a categoria por IA</td><td>Interesse legítimo (f); podes opor-te desligando «Categorizar com IA»</td></tr>
+<tr><td>Totais do orçamento por grupo (nunca movimentos, lojas, IBAN ou saldos)</td><td>Escrever a explicação do orçamento por IA</td><td>Execução do contrato (b)</td></tr>
+<tr><td>Contagem diária de pedidos às funções do servidor, por conta</td><td>Limitar abusos e custos</td><td>Interesse legítimo (f)</td></tr>
+<tr><td>Endereços públicos das carteiras de cripto que adicionas</td><td>Ler saldos, preços e histórico</td><td>Execução do contrato (b)</td></tr>
+<tr><td>Relatórios de erro técnicos, filtrados para não levarem valores, nomes, lojas nem textos teus</td><td>Encontrar e corrigir falhas</td><td>Interesse legítimo (f)</td></tr>
+<tr><td>Dados técnicos de ligação (endereço IP, modelo e versão do sistema), recebidos por qualquer servidor contactado</td><td>Entregar o pedido e as atualizações da app</td><td>Interesse legítimo (f)</td></tr>
+</table>
+<p>Não tomamos decisões automatizadas com efeitos jurídicos ou significativos sobre ti (RGPD, art. 22.º). As categorias e textos feitos por IA são sugestões que podes corrigir, e a app indica quando uma categoria foi escolhida pela IA. Não tratamos categorias especiais de dados (art. 9.º) com nenhuma finalidade; um movimento pode revelá-las indiretamente (por exemplo, um pagamento numa farmácia), por isso os movimentos ficam no teu iPhone.</p>
+<p>Fornecer os dados da conta é necessário para usar a app. Tudo o resto é opcional: só é tratado se ligares um banco, adicionares uma carteira ou mantiveres a categorização ligada.</p>
 
-<p>Antes de a app ficar disponível a outras pessoas, esta página será substituída por uma política de privacidade completa.</p>
+<h3>4. Quem recebe dados (subcontratantes e serviços)</h3>
+<ul>
+<li><strong>Supabase</strong> (servidor e contas), alojado na União Europeia (Frankfurt).</li>
+<li><strong>Enable Banking Oy</strong> (Finlândia, prestador de serviços de informação sobre contas autorizado ao abrigo da PSD2): faz a ligação ao teu banco. Nesta beta, as ligações são feitas pela aplicação do responsável na Enable Banking. Aplicam-se também a política da Enable Banking e a do teu banco.</li>
+<li><strong>Groq, Inc.</strong> (EUA): categorização e explicação do orçamento por IA. Está configurada para não guardar pedidos («Zero Data Retention») e, por contrato, não usa os dados para treinar modelos.</li>
+<li><strong>Sentry</strong>: relatórios de erro, alojados na União Europeia (Alemanha).</li>
+<li><strong>Zerion Inc.</strong> (EUA), <strong>Alchemy</strong> (EUA), <strong>mempool.space</strong> e a rede <strong>Sui</strong>: recebem os endereços públicos das carteiras que adicionas.</li>
+<li><strong>Binance</strong> e <strong>Interactive Brokers</strong>: só se as ligares; o iPhone fala diretamente com elas, com a tua chave só de leitura, sem passar pelo nosso servidor.</li>
+<li><strong>Serviços públicos de preços e câmbios</strong> (Yahoo Finance, CoinGecko, Binance, Jupiter, Frankfurter): recebem apenas o nome do ativo ou da moeda, nunca dados teus além dos dados técnicos de ligação.</li>
+<li><strong>Expo</strong> (EUA): entrega as atualizações da app.</li>
+<li><strong>Apple</strong> (TestFlight, entrada com a Apple, cópia de segurança do iCloud) e <strong>Google</strong> (entrada com a Google), segundo as políticas deles. Pelo TestFlight, a Apple partilha connosco o teu email de convite, as opiniões que envias e os relatórios de falha.</li>
+</ul>
 
-<p><strong>Contacto:</strong> <a href="mailto:abilio.tracker@outlook.com">abilio.tracker@outlook.com</a></p>
+<h3>5. Transferências para fora do Espaço Económico Europeu</h3>
+<p>Alguns serviços acima estão nos EUA. Essas transferências baseiam-se na Decisão de Adequação do Quadro de Privacidade de Dados UE-EUA, quando a empresa está certificada, ou nas Cláusulas Contratuais-Tipo da Comissão Europeia (Decisão 2021/914), como prevê o acordo de tratamento de dados da Groq. Podes pedir-nos mais informação sobre estas garantias.</p>
+
+<h3>6. Durante quanto tempo</h3>
+<ul>
+<li><strong>No teu iPhone:</strong> até os apagares na app ou apagares a app. A cópia no iCloud segue as definições do teu iCloud.</li>
+<li><strong>Conta, ligações aos bancos e contagens de uso:</strong> até apagares a conta.</li>
+<li><strong>Autorização bancária:</strong> até à data de validade dada pelo banco (normalmente até 180 dias), até a revogares ou até apagares a conta.</li>
+<li><strong>Base de lojas</strong> (nomes de lojas e categorias, sem ligação a ninguém): mantida enquanto a app existir.</li>
+<li><strong>IA (Groq):</strong> não guardada.</li>
+<li><strong>Relatórios de erro:</strong> até 90 dias.</li>
+</ul>
+
+<h3>7. Apagar a conta</h3>
+<p>Em Perfil → «Apagar todos os meus dados», a app revoga as autorizações bancárias na Enable Banking, apaga a tua conta e tudo o que está ligada a ela no servidor, e apaga os dados do iPhone. Também podes pedir isto por email.</p>
+
+<h3>8. Os teus direitos</h3>
+<p>Tens direito de acesso, retificação, apagamento, limitação do tratamento, portabilidade e oposição (em especial ao tratamento por interesse legítimo), e de retirar um consentimento a qualquer momento, sem afetar o que foi feito antes. Responderemos no prazo de um mês. Podes revogar a autorização bancária no teu banco a qualquer momento. Tens o direito de apresentar reclamação à Comissão Nacional de Proteção de Dados (<a href="https://www.cnpd.pt">www.cnpd.pt</a>) ou à autoridade do teu país.</p>
+
+<h3>9. Segurança</h3>
+<p>Comunicações sempre encriptadas (HTTPS); autorização bancária encriptada no servidor; acesso aos dados de cada conta limitado ao próprio dono; chaves no Porta-chaves do iPhone; possibilidade de bloquear a app com Face ID. Se houver uma violação de dados que te possa afetar, avisamos-te e à CNPD, nos termos do RGPD.</p>
+
+<h3>10. Idade</h3>
+<p>O Abílio destina-se a maiores de 18 anos e não se dirige a crianças.</p>
+
+<h3>11. Residentes nos EUA</h3>
+<p>Não vendemos nem partilhamos informação pessoal para publicidade comportamental. Não usamos rastreio, por isso não há diferença no tratamento de sinais «Do Not Track». Podes pedir acesso ou apagamento pelo contacto acima.</p>
+
+<h3>12. Alterações</h3>
+<p>Se esta política mudar de forma relevante, avisamos-te na app ou por email antes da alteração. Antes de o Abílio ficar disponível ao público, esta página será substituída por uma versão completa.</p>
 </section>
 
-<section lang="en">
+<section lang="en" id="en">
 <h2>English</h2>
-<p>Abílio is a personal finance iPhone app <strong>under development</strong>. At this stage it is used <strong>only by its creator</strong>, with their own accounts, for personal and non-commercial use. It is not available to the public.</p>
 
-<h3>In short</h3>
+<h3>1. Who we are</h3>
+<p>Abílio is a personal finance iPhone app <strong>under development</strong>, in a <strong>closed beta</strong> distributed through TestFlight to a small group of invited people, for personal and non-commercial use. It is not available to the public.</p>
+<p><strong>Controller:</strong> José Maria Lindo dos Santos Filipe de Magalhães, individual, Portugal. <strong>Contact:</strong> <a href="mailto:abilio.tracker@outlook.com">abilio.tracker@outlook.com</a>. There is no data protection officer (not required at this scale); use the same contact for any privacy matter.</p>
+
+<h3>2. The principle</h3>
 <ul>
-<li><strong>Read-only.</strong> Abílio makes no payments or transfers and never moves money.</li>
-<li><strong>We never ask for bank credentials.</strong> Access is authorised directly at the bank through Enable Banking (an authorised provider under PSD2).</li>
-<li><strong>Data stays on the iPhone.</strong> Balances and transactions are stored on the phone. The server (Supabase, European Union) only stores the encrypted bank authorisation identifier; transactions only pass through it during synchronisation.</li>
-<li><strong>We do not share or sell data</strong>, and there is no advertising or tracking.</li>
+<li><strong>Your financial data stays on your iPhone.</strong> Balances, transactions, categories, budget, goals, wallets and investments are stored in a database on the phone. Keys and tokens you enter (for example for Binance or Interactive Brokers) are kept in the iPhone Keychain.</li>
+<li><strong>Read-only.</strong> Abílio makes no payments, transfers or trades and never moves money.</li>
+<li><strong>We never ask for bank credentials.</strong> Access is authorised at your bank.</li>
+<li><strong>We do not sell data</strong>, show no ads, use no usage analytics and do not track you across apps or websites.</li>
 </ul>
 
-<h3>Your rights</h3>
-<p>You can request access to, correction or deletion of your data, and revoke the bank authorisation at any time at your bank or by writing to the contact below. You can also lodge a complaint with the Portuguese data protection authority (<a href="https://www.cnpd.pt">CNPD</a>).</p>
+<h3>3. What we process, why, and on what basis</h3>
+<table>
+<tr><th>Data</th><th>Purpose</th><th>Legal basis (GDPR Art. 6)</th></tr>
+<tr><td>Email and account identifier (from Sign in with Apple or Google)</td><td>Create the account and sign in</td><td>Contract (b)</td></tr>
+<tr><td>Chosen bank, connection status and validity, bank authorisation identifier (encrypted)</td><td>Connect and sync your bank accounts</td><td>Contract (b); account access is authorised by you at the bank under PSD2</td></tr>
+<tr><td>Bank balances and transactions</td><td>Show them in the app. They pass through the server only during sync and are not stored there</td><td>Contract (b)</td></tr>
+<tr><td>Store name of a transaction (names of people excluded)</td><td>Look up its category in a shared store database. When no one knows the store, the name is counted anonymously so it can be categorised by hand for everyone</td><td>Legitimate interest (f) in automatic categorisation; you can object by turning off “Categorise with AI”</td></tr>
+<tr><td>Description and amount of transactions from unknown stores</td><td>Suggest a category with AI</td><td>Legitimate interest (f); you can object by turning off “Categorise with AI”</td></tr>
+<tr><td>Budget totals per group (never transactions, stores, IBAN or balances)</td><td>Write the budget explanation with AI</td><td>Contract (b)</td></tr>
+<tr><td>Daily count of server function requests, per account</td><td>Limit abuse and costs</td><td>Legitimate interest (f)</td></tr>
+<tr><td>Public addresses of crypto wallets you add</td><td>Read balances, prices and history</td><td>Contract (b)</td></tr>
+<tr><td>Technical error reports, filtered so they carry no amounts, names, stores or your texts</td><td>Find and fix bugs</td><td>Legitimate interest (f)</td></tr>
+<tr><td>Technical connection data (IP address, device model and OS version), received by any server contacted</td><td>Deliver the request and app updates</td><td>Legitimate interest (f)</td></tr>
+</table>
+<p>We make no automated decisions with legal or similarly significant effects on you (GDPR Art. 22). AI categories and texts are suggestions you can correct, and the app shows when a category was chosen by AI. We do not process special categories of data (Art. 9) for any purpose; a transaction may reveal them indirectly (for example, a pharmacy payment), which is why transactions stay on your iPhone.</p>
+<p>Account data is required to use the app. Everything else is optional and only processed if you connect a bank, add a wallet or keep categorisation on.</p>
 
-<p>Before the app is made available to other people, this page will be replaced by a complete privacy policy.</p>
+<h3>4. Who receives data (processors and services)</h3>
+<ul>
+<li><strong>Supabase</strong> (server and accounts), hosted in the European Union (Frankfurt).</li>
+<li><strong>Enable Banking Oy</strong> (Finland, account information service provider authorised under PSD2): connects to your bank. In this beta, connections are made through the controller's Enable Banking application. Enable Banking's and your bank's policies also apply.</li>
+<li><strong>Groq, Inc.</strong> (USA): AI categorisation and budget explanation. Configured not to retain requests (“Zero Data Retention”) and contractually barred from training on the data.</li>
+<li><strong>Sentry</strong>: error reports, hosted in the European Union (Germany).</li>
+<li><strong>Zerion Inc.</strong> (USA), <strong>Alchemy</strong> (USA), <strong>mempool.space</strong> and the <strong>Sui</strong> network: receive the public addresses of wallets you add.</li>
+<li><strong>Binance</strong> and <strong>Interactive Brokers</strong>: only if you connect them; the iPhone talks to them directly with your read-only key, without passing through our server.</li>
+<li><strong>Public price and exchange-rate services</strong> (Yahoo Finance, CoinGecko, Binance, Jupiter, Frankfurter): receive only the asset or currency name, never your data beyond technical connection data.</li>
+<li><strong>Expo</strong> (USA): delivers app updates.</li>
+<li><strong>Apple</strong> (TestFlight, Sign in with Apple, iCloud backup) and <strong>Google</strong> (Sign in with Google), under their own policies. Through TestFlight, Apple shares with us your invitation email, the feedback you send and crash reports.</li>
+</ul>
 
-<p><strong>Contact:</strong> <a href="mailto:abilio.tracker@outlook.com">abilio.tracker@outlook.com</a></p>
+<h3>5. Transfers outside the European Economic Area</h3>
+<p>Some services above are in the USA. These transfers rely on the EU-US Data Privacy Framework adequacy decision, where the company is certified, or on the European Commission's Standard Contractual Clauses (Decision 2021/914), as provided in Groq's data processing addendum. You can ask us for more information about these safeguards.</p>
+
+<h3>6. How long</h3>
+<ul>
+<li><strong>On your iPhone:</strong> until you delete them in the app or delete the app. The iCloud backup follows your iCloud settings.</li>
+<li><strong>Account, bank connections and usage counts:</strong> until you delete the account.</li>
+<li><strong>Bank authorisation:</strong> until the expiry set by the bank (usually up to 180 days), until you revoke it, or until you delete the account.</li>
+<li><strong>Store database</strong> (store names and categories, linked to no one): kept while the app exists.</li>
+<li><strong>AI (Groq):</strong> not retained.</li>
+<li><strong>Error reports:</strong> up to 90 days.</li>
+</ul>
+
+<h3>7. Deleting your account</h3>
+<p>In Profile → “Delete all my data”, the app revokes the bank authorisations at Enable Banking, deletes your account and everything linked to it on the server, and erases the data on the iPhone. You can also request this by email.</p>
+
+<h3>8. Your rights</h3>
+<p>You have the right of access, rectification, erasure, restriction, portability and objection (in particular to processing based on legitimate interest), and to withdraw any consent at any time without affecting earlier processing. We will reply within one month. You can revoke the bank authorisation at your bank at any time. You have the right to lodge a complaint with the Portuguese data protection authority (<a href="https://www.cnpd.pt">CNPD</a>) or the authority in your country.</p>
+
+<h3>9. Security</h3>
+<p>All communications encrypted (HTTPS); bank authorisation encrypted on the server; each account's data accessible only to its owner; keys in the iPhone Keychain; optional Face ID lock. If a data breach may affect you, we will notify you and the CNPD as required by the GDPR.</p>
+
+<h3>10. Age</h3>
+<p>Abílio is intended for people aged 18 or over and is not directed at children.</p>
+
+<h3>11. US residents</h3>
+<p>We do not sell or share personal information for cross-context behavioural advertising. We do not track, so “Do Not Track” signals make no difference to how we process data. You can request access or deletion through the contact above.</p>
+
+<h3>12. Changes</h3>
+<p>If this policy changes materially, we will tell you in the app or by email before the change. Before Abílio is made available to the public, this page will be replaced by a complete version.</p>
 </section>
 </main>
 </body>
