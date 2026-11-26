@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Abílio · A voltar à app</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <main>
+    <h1>A voltar ao Abílio…</h1>
+    <p id="msg">Se a app não abrir sozinha, toca no botão.</p>
+    <p><a id="open" href="#">Abrir o Abílio</a></p>
+  </main>
+  <script>
+    // O banco devolve aqui (Enable Banking só aceita https). Esta página não guarda nem envia nada:
+    // passa o código e o estado para a app. O prefixo do estado diz qual app abrir.
+    (function () {
+      var query = new URLSearchParams(location.search);
+      var state = query.get('state') || '';
+      var scheme = state.indexOf('dev-') === 0 ? 'abilio-dev' : 'abilio';
+      var out = new URLSearchParams();
+      ['code', 'state', 'error'].forEach(function (k) { if (query.get(k)) out.set(k, query.get(k)); });
+      var target = scheme + '://bancos?' + out.toString();
+      document.getElementById('open').href = target;
+      location.replace(target);
+    })();
+  </script>
+</body>
+</html>
