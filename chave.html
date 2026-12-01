@@ -2430,7 +2430,9 @@ var qrcode = function() {
           var k = lerPem(String(leitor.result));
           if (!k) { erro('Este ficheiro não é uma chave privada válida. Escolhe o ficheiro .pem que a Enable Banking te deu ao registar a aplicação (tem de começar por BEGIN PRIVATE KEY).'); return; }
           kt = k.kt; key = k.key;
-          app = f.name.replace(/\.pem$/i, '').trim().replace(/\s*\(\d+\)$/, '').trim();
+          // O Safari grava «<id>.pem.txt»: o id é o UUID do nome, como na app (parseKeyFile).
+          var uuid = /[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/i.exec(f.name);
+          app = uuid ? uuid[0] : f.name.replace(/\.txt$/i, '').replace(/\.pem$/i, '').trim();
           $('app').value = app;
           $('campo-app').hidden = pareceUuid(app);
           $('resultado').hidden = false;
